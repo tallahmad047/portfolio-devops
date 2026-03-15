@@ -1,0 +1,13 @@
+<div class="skill-badge" *ngIf="skill">
+  <span class="skill-icon">{{ skill.icon }}</span>
+  <div class="skill-info">
+    <span class="skill-name">{{ skill.name }}</span>
+    <span class="skill-category">{{ skill.category }}</span>
+  </div>
+  <div class="skill-level">
+    <div class="level-bar">
+      <div class="level-fill" [style.width.%]="skill.level"></div>
+    </div>
+    <span class="level-value">{{ skill.level }}%</span>
+  </div>
+</div>

@@ -1,0 +1,22 @@
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Mes <span>Projets</span></h2>
+    <p class="section-subtitle">Quelques réalisations DevOps notables</p>
+
+    <div class="projects-grid">
+      <div class="project-card" *ngFor="let project of projects" [class.featured]="project.featured">
+        <div class="project-header">
+          <span class="project-icon">&#9881;</span>
+          <div class="project-links">
+            <a [href]="project.githubUrl" target="_blank" class="link-btn">GitHub</a>
+          </div>
+        </div>
+        <h3 class="project-title">{{ project.title }}</h3>
+        <p class="project-desc">{{ project.description }}</p>
+        <div class="project-tags">
+          <span class="tag" *ngFor="let s of project.stack">{{ s }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

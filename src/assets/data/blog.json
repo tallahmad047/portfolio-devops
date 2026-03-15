@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Kubernetes en production : MicroK8s vs Kubespray",
+    "summary": "Retour d'expérience sur le déploiement de clusters K8s à l'ARTP — choix des outils, pièges à éviter et bonnes pratiques.",
+    "tags": ["Kubernetes", "MicroK8s", "Kubespray", "Production"],
+    "publishedAt": "2025-01-15",
+    "readTime": 8
+  },
+  {
+    "id": 2,
+    "title": "DevSecOps : intégrer Trivy et OWASP ZAP dans Jenkins",
+    "summary": "Comment j'ai sécurisé mes pipelines CI/CD en intégrant des outils de scan de vulnérabilités à chaque build.",
+    "tags": ["DevSecOps", "Jenkins", "Trivy", "OWASP ZAP"],
+    "publishedAt": "2025-02-03",
+    "readTime": 6
+  },
+  {
+    "id": 3,
+    "title": "Kong API Gateway + Keycloak : gestion du trafic et IAM",
+    "summary": "Architecture complète pour sécuriser vos microservices avec Kong comme proxy et Keycloak pour l'authentification.",
+    "tags": ["Kong", "Keycloak", "API Gateway", "IAM"],
+    "publishedAt": "2025-02-20",
+    "readTime": 7
+  }
+]

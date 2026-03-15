@@ -1,0 +1,4 @@
+[
+  { "id": 1, "url": "assets/images/photo1.jpg", "caption": "DevOps Summit 2024", "category": "Événements" },
+  { "id": 2, "url": "assets/images/photo2.jpg", "caption": "Homelab setup", "category": "Setup" }
+]

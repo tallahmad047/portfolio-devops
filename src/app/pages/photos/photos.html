@@ -1,0 +1,16 @@
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Mes <span>Photos</span></h2>
+    <p class="section-subtitle">Événements, setup et moments DevOps</p>
+
+    <div class="photos-grid">
+      <figure class="photo-card" *ngFor="let photo of photos">
+        <img [src]="photo.url" [alt]="photo.caption">
+        <figcaption>
+          <span class="caption">{{ photo.caption }}</span>
+          <span class="category">{{ photo.category }}</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>

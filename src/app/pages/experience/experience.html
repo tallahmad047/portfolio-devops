@@ -1,0 +1,31 @@
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Mon <span>Expérience</span></h2>
+    <p class="section-subtitle">Parcours professionnel dans le domaine DevOps</p>
+
+    <div class="timeline">
+      <div class="timeline-item" *ngFor="let exp of experiences">
+        <div class="timeline-dot" [class.current]="exp.current"></div>
+        <div class="timeline-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">{{ exp.role }}</h3>
+              <p class="exp-company">{{ exp.company }}</p>
+            </div>
+            <div class="exp-dates">
+              <span class="badge-current" *ngIf="exp.current">Actuel</span>
+              <span class="exp-period">
+                {{ exp.startDate | slice:0:7 }} →
+                {{ exp.current ? 'Aujourd\'hui' : (exp.endDate | slice:0:7) }}
+              </span>
+            </div>
+          </div>
+          <p class="exp-desc">{{ exp.description }}</p>
+          <div class="exp-tags">
+            <span class="tag" *ngFor="let s of exp.stack">{{ s }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

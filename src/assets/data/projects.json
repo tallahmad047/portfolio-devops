@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Cluster Kubernetes Production - ARTP",
+    "description": "Déploiement de clusters K8s Dev/PreProd avec MicroK8s et Production/IsoProd avec Kubespray pour haute disponibilité. Kong API Gateway + Keycloak IAM + pipelines CI/CD sécurisés.",
+    "stack": ["Kubernetes", "MicroK8s", "Kubespray", "Kong Gateway", "Keycloak", "Jenkins"],
+    "githubUrl": "https://github.com/tallahmad047",
+    "imageUrl": "assets/images/k8s.png",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Full Microservices E-Commerce DevOps",
+    "description": "Architecture microservices e-commerce complète avec Spring Boot, conteneurisation Docker, orchestration Kubernetes, CI/CD Jenkins, monitoring Prometheus/Grafana et événements Kafka.",
+    "stack": ["Spring Boot", "Docker", "Kubernetes", "Jenkins", "Kafka", "Prometheus"],
+    "githubUrl": "https://github.com/tallahmad047",
+    "imageUrl": "assets/images/microservices.png",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Infrastructure Terraform AWS",
+    "description": "Déploiement d'une application Flask avec modèle ML sur AWS EC2. Automatisation complète avec Terraform : VPC, Security Groups, EC2. Infrastructure as Code reproductible.",
+    "stack": ["Terraform", "AWS", "EC2", "Flask", "Python", "VPC"],
+    "githubUrl": "https://github.com/tallahmad047",
+    "imageUrl": "assets/images/terraform.png",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "Système Bancaire Microservices CI/CD",
+    "description": "Système de gestion bancaire complet avec workflow CI/CD Jenkins, GitHub, SonarQube, Docker et Kubernetes. Automatisation des déploiements et amélioration de la qualité du code.",
+    "stack": ["Jenkins", "SonarQube", "Docker", "Kubernetes", "GitHub"],
+    "githubUrl": "https://github.com/tallahmad047",
+    "imageUrl": "assets/images/banking.png",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "DevSecOps Pipeline avec OWASP ZAP & Trivy",
+    "description": "Intégration d'outils de sécurité (SonarQube, Trivy, OWASP ZAP) dans les pipelines CI/CD Jenkins. Analyse de vulnérabilités automatisée à chaque build.",
+    "stack": ["Jenkins", "SonarQube", "Trivy", "OWASP ZAP", "Docker"],
+    "githubUrl": "https://github.com/tallahmad047",
+    "imageUrl": "assets/images/devsecops.png",
+    "featured": false
+  }
+]

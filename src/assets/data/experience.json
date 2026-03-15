@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "company": "ARTP - Autorité de Régulation des Télécommunications et des Postes",
+    "role": "Ingénieur DevSecOps",
+    "startDate": "2024-12",
+    "endDate": null,
+    "current": true,
+    "description": "Mise en place de clusters Kubernetes Dev/PreProd avec MicroK8s et Production/IsoProd avec Kubespray. Configuration de Kong API Gateway, Keycloak IAM, pipelines CI/CD sécurisés avec Jenkins. Intégration de SonarQube, Trivy et OWASP ZAP. Réduction du temps de déploiement de 60% grâce à l'automatisation.",
+    "stack": ["Kubernetes", "MicroK8s", "Kubespray", "Kong Gateway", "Keycloak", "Jenkins", "SonarQube", "Trivy", "Prometheus", "Grafana"]
+  },
+  {
+    "id": 2,
+    "company": "Projet Personnel",
+    "role": "Architecte Full Microservices & DevOps",
+    "startDate": "2024-09",
+    "endDate": null,
+    "current": true,
+    "description": "Développement et conteneurisation de microservices e-commerce avec Spring Boot et Docker. Orchestration Kubernetes, pipelines CI/CD Jenkins, monitoring Prometheus/Grafana, gestion des événements asynchrones avec Apache Kafka.",
+    "stack": ["Spring Boot", "Docker", "Kubernetes", "Jenkins", "Prometheus", "Grafana", "Apache Kafka"]
+  },
+  {
+    "id": 3,
+    "company": "Projet Personnel",
+    "role": "Ingénieur DevOps - Déploiement Microservice K8s",
+    "startDate": "2024-06",
+    "endDate": "2024-08",
+    "current": false,
+    "description": "Développement et conteneurisation d'un microservice produit avec Spring Boot et Docker. Déploiement sur cluster Kubernetes avec pipeline CI/CD Jenkins et monitoring Prometheus/Grafana.",
+    "stack": ["Spring Boot", "Docker", "Kubernetes", "Jenkins", "Prometheus", "Grafana"]
+  },
+  {
+    "id": 4,
+    "company": "UCAD",
+    "role": "Ingénieur Infrastructure - Projet Terraform AWS",
+    "startDate": "2024-05",
+    "endDate": "2024-05",
+    "current": false,
+    "description": "Déploiement d'une application Flask avec modèle ML sur EC2 AWS. Automatisation de l'infrastructure avec Terraform (VPC, Security Groups, EC2). Infrastructure as Code reproductible.",
+    "stack": ["Terraform", "AWS", "EC2", "Flask", "Python", "VPC"]
+  },
+  {
+    "id": 5,
+    "company": "UCAD",
+    "role": "Ingénieur DevOps - Système Bancaire Microservices",
+    "startDate": "2024-05",
+    "endDate": "2024-05",
+    "current": false,
+    "description": "Développement d'un système de gestion bancaire complet. Workflow CI/CD avec Jenkins, GitHub, SonarQube, Docker et Kubernetes. Amélioration de la qualité du code et automatisation des déploiements.",
+    "stack": ["Jenkins", "GitHub", "SonarQube", "Docker", "Kubernetes"]
+  }
+]
